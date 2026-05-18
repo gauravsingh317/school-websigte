@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | REAL DAIMOND PUBLIC SCHOOL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260503a" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>REAL DAIMOND PUBLIC SCHOOL</span></div>
+    <nav class="nav" id="nav">
+      <a href="index.html#hero">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#academics">Academics</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="login.html" class="btn ghost">Login</a>
+    </nav>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="section auth-page">
+      <div class="auth__panel card auth__panel--wide">
+        <div class="section__title">
+          <p class="eyebrow">Access Portal</p>
+          <h2>Login or Sign Up</h2>
+          <p class="section__lead">Choose your role to continue. This is a frontend-only UI — connect to your backend when ready.</p>
+        </div>
+        <div class="auth__tabs">
+          <button class="auth__tab active" data-mode="login">Login</button>
+          <button class="auth__tab" data-mode="signup">Sign Up</button>
+        </div>
+        <div class="role-tabs">
+          <button class="role-tab active" data-role="student">Student</button>
+          <button class="role-tab" data-role="teacher">Teacher</button>
+          <button class="role-tab" data-role="admin">Admin</button>
+        </div>
+        <form class="auth__form" id="authForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group" id="idField">
+            <label for="id">ID / Roll Number</label>
+            <input type="text" id="id" name="id" placeholder="Enter ID" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn primary" id="submitBtn">Login</button>
+          <p class="form-hint" id="formHint">New here? Switch to Sign Up.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="login.js?v=20260503a"></script>
+</body>
+</html>

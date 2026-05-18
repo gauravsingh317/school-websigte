@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration | REAL DAIMOND PUBLIC SCHOOL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260503a" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>REAL DAIMOND PUBLIC SCHOOL</span></div>
+    <nav class="nav" id="nav">
+      <a href="index.html#hero">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#academics">Academics</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="login.html" class="btn ghost">Login</a>
+    </nav>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="section auth-page registration-page">
+      <div class="auth__panel card auth__panel--wide registration-panel">
+        <div class="section__title">
+          <p class="eyebrow">Registration</p>
+          <h2>Admission Enquiry Form</h2>
+          <p class="section__lead">Fill the form and submit. Your details will open in WhatsApp and can be sent directly for admission enquiry.</p>
+        </div>
+
+        <form class="auth__form registration-form" id="registrationForm" action="https://formsubmit.co/gauravsingh31705@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New Admission Registration - REAL DAIMOND PUBLIC SCHOOL" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="http://127.0.0.1:5502/registration.html?submitted=1" />
+          <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter student name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="parentName">Parent Name</label>
+            <input type="text" id="parentName" name="parentName" placeholder="Enter parent name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phoneNumber">Phone Number</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter phone number" required />
+          </div>
+
+          <div class="form-group">
+            <label for="emailAddress">Email Address</label>
+            <input type="email" id="emailAddress" name="emailAddress" placeholder="Enter email address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="admissionClass">Class For Admission</label>
+            <select id="admissionClass" name="admissionClass" required>
+              <option value="">Select class</option>
+              <option value="Nursery">Nursery</option>
+              <option value="LKG">LKG</option>
+              <option value="UKG">UKG</option>
+              <option value="1st">1st</option>
+              <option value="2nd">2nd</option>
+              <option value="3rd">3rd</option>
+              <option value="4th">4th</option>
+              <option value="5th">5th</option>
+              <option value="6th">6th</option>
+              <option value="7th">7th</option>
+              <option value="8th">8th</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" placeholder="Enter address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="previousClass">Previous Class</label>
+            <select id="previousClass" name="previousClass">
+              <option value="">Select previous class</option>
+              <option value="No previous class">No previous class</option>
+              <option value="Nursery">Nursery</option>
+              <option value="LKG">LKG</option>
+              <option value="UKG">UKG</option>
+              <option value="1st">1st</option>
+              <option value="2nd">2nd</option>
+              <option value="3rd">3rd</option>
+              <option value="4th">4th</option>
+              <option value="5th">5th</option>
+              <option value="6th">6th</option>
+              <option value="7th">7th</option>
+              <option value="8th">8th</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Additional Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Any additional details"></textarea>
+          </div>
+
+          <button type="submit" class="btn primary">Submit</button>
+          <p class="form-hint">After submit, the registration details will be sent to the school email inbox.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260503a"></script>
+</body>
+</html>
